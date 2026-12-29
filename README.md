@@ -12,7 +12,7 @@ I also use Python, SQL and Power BI to explore how cities handle service request
 
 | Project | What I built | Tools |
 | --- | --- | --- |
-| **network-portfolio** | 10 simulations and 12 lab exercises covering routing, switching and troubleshooting. | GNS3, Cisco IOS, Wireshark |
+| **networkportfolio** | 10 simulations and 12 lab exercises covering routing, switching and troubleshooting. | GNS3, Cisco IOS, Wireshark |
 | **CityPulse** | A dashboard tracking how quickly 17,436 NYC transportation requests closed. | Python, SQLite, Power BI |
 | **RetailLens** | A sales dashboard and customer segmentation analysis covering 4,338 identified buyers. | Python, SQL, Power BI |
 
