@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 185" width="1000" height="185" role="img" aria-labelledby="title">
+<title id="title">Sanjay Kumar Tummala | Network Engineering and Data Analytics</title>
+<defs>
+ <linearGradient id="bg"><stop stop-color="#081428"/><stop offset="1" stop-color="#113250"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#83b4ed" opacity=".08"/></pattern>
+ <g id="switch" stroke="#55e7e5" fill="#102943" stroke-width="2"><rect x="-24" y="-13" width="48" height="26" rx="6"/><path d="M-14 -4H13l-5 -5M14 4h-27l5 5" fill="none" stroke-linejoin="round"/></g>
+ <g id="pc" stroke="#aad7fe" fill="#102943" stroke-width="2"><rect x="-15" y="-11" width="30" height="20" rx="3"/><path d="M0 9v6m-9 0H9"/></g>
+</defs>
+<rect width="1000" height="185" fill="url(#bg)" rx="16"/>
+<rect x="614" width="386" height="185" fill="url(#grid)" rx="16"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="40" y="46" font-size="15" fill="#64e4df" letter-spacing="3" font-weight="700">PROJECT PORTFOLIO</text>
+<text x="38" y="103" font-size="46" font-weight="700" fill="#f6fbff">Sanjay Kumar Tummala</text>
+<text x="40" y="146" fill="#c1d9f1" font-size="24">Network Engineering  ·  Data Analytics</text>
+</g>
+<g fill="none" stroke-width="2" stroke="#5993b9"><path d="M685 92H742V46H816M742 92V139H816M816 46H881V92H939M816 139H881V92"/><path d="M816 46V139" stroke-dasharray="5 6"/><path d="M685 92H742V46H881V92H939" stroke="#55e7e5"/></g>
+<use href="#pc" x="685" y="92"/><use href="#switch" x="816" y="46"/><use href="#switch" x="816" y="139"/><use href="#pc" x="939" y="92"/>
+<path stroke="#fff" stroke-width="5" d="M716 92h11M852 46h11M881 71v9"/>
+</svg>
