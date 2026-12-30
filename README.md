@@ -1,19 +1,26 @@
-![Sanjay Kumar Tummala — Network Engineering and Data Analytics](assets/header.svg)
+# Sanjay Kumar Tummala
 
-## About me
+**Network Engineering · NOC Support**  |  Hyderabad, India
 
-I’m Sanjay, a computer science graduate from Amrita Vishwa Vidyapeetham, Chennai. I’m based in Hyderabad and looking for my first role in network engineering, NOC operations or network support.
+[Portfolio](https://sanjaykumar2607.github.io/) · [Résumé](https://drive.google.com/file/d/1HjS7RgU5bsmbgRA_WjlezK-vCQRtqi5F/view) · [LinkedIn](https://www.linkedin.com/in/sanjaykumarcs/) · [Email](mailto:sanjaykumartummala@gmail.com)
 
-I’ve completed CCNA training and built 10 network simulations. I enjoy tracing connectivity problems from the client to the router. In one lab, I matched a DHCP lease on a Cisco router to the four messages I captured in Wireshark.
+I’m a Computer Science graduate from Amrita Vishwa Vidyapeetham, Chennai, seeking my first network engineering or NOC support role. I completed CCNA training and built 10 network simulations using Cisco IOS, GNS3 and Packet Tracer.
 
-I also use Python, SQL and Power BI to explore how cities handle service requests and how customers shop.
+## How I troubleshoot
 
-## Selected projects
+In a DHCP lab, I followed a client from its first Discover message to the final Acknowledge in Wireshark. I then matched the assigned address to the router’s binding table. That gave me two ways to verify the lease.
 
-| Project | What I built | Tools |
-| --- | --- | --- |
-| **networkportfolio** | 10 simulations and 12 lab exercises covering routing, switching and troubleshooting. | GNS3, Cisco IOS, Wireshark |
-| **CityPulse** | A dashboard tracking how quickly 17,436 NYC transportation requests closed. | Python, SQLite, Power BI |
-| **RetailLens** | A sales dashboard and customer segmentation analysis covering 4,338 identified buyers. | Python, SQL, Power BI |
+[Explore the networking labs](https://sanjaykumar2607.github.io/networkportfolio/) · [View the repository](https://github.com/sanjaykumar2607/networkportfolio)
 
-**Email** · <sanjaykumartummala@gmail.com>
+| Scenario | What I checked |
+| --- | --- |
+| Multi-area OSPF | Compared next hops before and after a link failure. |
+| Switching | Checked VLAN trunks, spanning-tree roles and LACP bundles. |
+| Gateway redundancy | Tracked HSRP and VRRP role changes during failover. |
+
+## Data analysis
+
+I use Python, SQL and Power BI to investigate operational and customer data.
+
+- **[CityPulse](https://github.com/sanjaykumar2607/CityPulse)** — Of 17,436 NYC transportation requests, 63.1% had a recorded closure within seven days. [Explore by borough](https://sanjaykumar2607.github.io/CityPulse/dashboard/).
+- **[RetailLens](https://github.com/sanjaykumar2607/RetailLens)** — Analyzed 541,909 transaction lines and segmented 4,338 identified customers by recency, frequency and spending. [Explore sales](https://sanjaykumar2607.github.io/RetailLens/).
