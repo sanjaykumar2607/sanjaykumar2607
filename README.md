@@ -18,9 +18,13 @@ In a DHCP lab, I followed a client from its first Discover message to the final 
 | Switching | Checked VLAN trunks, spanning-tree roles and LACP bundles. |
 | Gateway redundancy | Tracked HSRP and VRRP role changes during failover. |
 
-## Data analysis
+## [Data science & analytics](https://sanjaykumar2607.github.io/data-science.html)
 
 I use Python, SQL and Power BI to investigate operational and customer data.
 
 - **[CityPulse](https://github.com/sanjaykumar2607/CityPulse)** — Of 17,436 NYC transportation requests, 63.1% had a recorded closure within seven days. [Explore by borough](https://sanjaykumar2607.github.io/CityPulse/dashboard/).
 - **[RetailLens](https://github.com/sanjaykumar2607/RetailLens)** — Analyzed 541,909 transaction lines and segmented 4,338 identified customers by recency, frequency and spending. [Explore sales](https://sanjaykumar2607.github.io/RetailLens/).
+
+## [Cybersecurity labs](https://sanjaykumar2607.github.io/cybersecurity.html)
+
+I use Wireshark to inspect network traffic and Sysmon and Splunk to review Windows process activity. I also volunteered with WingCode Partner / CyberHelps on cybercrime awareness and reporting guidance.
